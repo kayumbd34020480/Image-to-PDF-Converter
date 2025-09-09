@@ -1,0 +1,5 @@
+{
+  "name": "Image to PDF Converter Pro",
+  "description": "A professional tool to convert multiple images into a single PDF with extensive customization options. Features include image reordering, rotation, page size selection, orientation, margins, and various image fitting modes.",
+  "requestFramePermissions": []
+}
